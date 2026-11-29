@@ -1,0 +1,232 @@
+{
+ "version": 2,
+ "updated": "2026-11-29T17:50:50Z",
+ "events": [],
+ "world": {
+  "version": 1,
+  "welcome": {
+   "title": "Welcome to Blue Station",
+   "text": "Make yourself at home. Upcoming Blue Star events are on the board."
+  },
+  "notice": "",
+  "featured": "The Fifth Star",
+  "groups": [
+   {
+    "name": "The Fifth Star",
+    "tagline": "Come find us somewhere between the infinite cosmos and the edge of your door",
+    "link": ""
+   },
+   {
+    "name": "Blue Shift Eclipse",
+    "tagline": "Where the star's dark side shines",
+    "link": ""
+   }
+  ],
+  "photos": [
+   {
+    "slot": "01",
+    "caption": ""
+   },
+   {
+    "slot": "02",
+    "caption": ""
+   },
+   {
+    "slot": "03",
+    "caption": ""
+   },
+   {
+    "slot": "04",
+    "caption": ""
+   },
+   {
+    "slot": "05",
+    "caption": ""
+   },
+   {
+    "slot": "06",
+    "caption": ""
+   },
+   {
+    "slot": "07",
+    "caption": ""
+   },
+   {
+    "slot": "08",
+    "caption": ""
+   }
+  ],
+  "shame": [
+   {
+    "slot": "01",
+    "caption": "he begged for this spot"
+   },
+   {
+    "slot": "02",
+    "caption": ""
+   },
+   {
+    "slot": "03",
+    "caption": ""
+   },
+   {
+    "slot": "04",
+    "caption": "First to lose both tables in the Eclipse."
+   },
+   {
+    "slot": "05",
+    "caption": ""
+   },
+   {
+    "slot": "06",
+    "caption": ""
+   }
+  ]
+ },
+ "sheets": {
+  "photos-a": {
+   "file": "sheets/photos-a.jpg",
+   "v": "43f67fd9e0",
+   "items": {
+    "01": {
+     "r": [
+      0.0,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "a": 1.3333
+    },
+    "02": {
+     "r": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "a": 1.3333
+    },
+    "03": {
+     "r": [
+      0.0,
+      0.0,
+      0.5,
+      0.5
+     ],
+     "a": 1.3333
+    },
+    "04": {
+     "r": [
+      0.5,
+      0.0,
+      0.5,
+      0.5
+     ],
+     "a": 1.3333
+    }
+   }
+  },
+  "photos-b": {
+   "file": "sheets/photos-b.jpg",
+   "v": "7deb94ce40",
+   "items": {
+    "05": {
+     "r": [
+      0.0,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "a": 1.3333
+    },
+    "06": {
+     "r": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "a": 1.3333
+    },
+    "07": {
+     "r": [
+      0.0,
+      0.0,
+      0.5,
+      0.5
+     ],
+     "a": 1.3333
+    },
+    "08": {
+     "r": [
+      0.5,
+      0.0,
+      0.5,
+      0.5
+     ],
+     "a": 1.3333
+    }
+   }
+  },
+  "shame": {
+   "file": "sheets/shame.jpg",
+   "v": "68e6cd6349",
+   "items": {
+    "01": {
+     "r": [
+      0.0,
+      0.76,
+      0.333008,
+      0.24
+     ],
+     "a": 1.776
+    },
+    "02": {
+     "r": [
+      0.333496,
+      0.76,
+      0.333008,
+      0.24
+     ],
+     "a": 1.776
+    },
+    "03": {
+     "r": [
+      0.666992,
+      0.76,
+      0.333008,
+      0.24
+     ],
+     "a": 1.776
+    },
+    "04": {
+     "r": [
+      0.0,
+      0.0,
+      0.333008,
+      0.7575
+     ],
+     "a": 0.5627
+    },
+    "05": {
+     "r": [
+      0.333496,
+      0.0,
+      0.333008,
+      0.7575
+     ],
+     "a": 0.5627
+    },
+    "06": {
+     "r": [
+      0.666992,
+      0.0,
+      0.333008,
+      0.7575
+     ],
+     "a": 0.5627
+    }
+   }
+  }
+ }
+}

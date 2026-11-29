@@ -1,0 +1,57 @@
+name: Update station sheets
+
+# When a photo, wall-of-shame picture, poster or world.json changes, rebuild the picture sheets and feed.json
+# that the Blue Hub world reads (see .github/scripts/build_feed.py). Event changes rebuild them from events.yml.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "station/photos/**"
+      - "station/shame/**"
+      - "station/posters/**"
+      - "station/world.json"
+      - ".github/scripts/build_feed.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: event-board
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet pillow
+
+      - name: Build station/feed.json and station/sheets/
+        run: python .github/scripts/build_feed.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git add -A station
+            if git diff --cached --quiet; then
+              exit 0
+            fi
+            git commit -q -m "Update station sheets"
+            if git push -q origin HEAD:main; then
+              exit 0
+            fi
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python .github/scripts/build_feed.py
+          done
+          exit 1
