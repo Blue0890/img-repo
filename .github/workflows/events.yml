@@ -39,6 +39,9 @@ jobs:
           EVENT_ISSUE: ${{ github.event.issue.number }}
         run: python .github/scripts/build_events.py
 
+      - name: Build station/feed.json and station/sheets/ (the Blue Hub world reads these)
+        run: python .github/scripts/build_feed.py
+
       - name: Commit if anything changed
         id: commit
         env:
@@ -62,5 +65,6 @@ jobs:
             git fetch -q origin main
             git reset -q --hard origin/main
             python .github/scripts/build_events.py
+            python .github/scripts/build_feed.py
           done
           exit 1

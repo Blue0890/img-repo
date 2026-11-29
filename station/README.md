@@ -21,9 +21,21 @@ The images in the top of the repo are untouched. Worlds may be loading them by t
 
 ## Swapping photos and text (no world re-upload)
 
-- **Photos:** replace a file in `photos/` (`01.jpg` … `08.jpg`) with a new image **of the same name**. Keep it at 2048 × 2048 pixels or smaller (VRChat refuses bigger ones); 1024 wide is plenty for a picture frame.
+- **Photos:** replace a file in `photos/` (`01.jpg` … `08.jpg`) with a new image **of the same name**, cropped to 4:3. Any size works: a robot shrinks it onto a shared sheet for the world (see "How fast changes show").
 - **Text:** edit `world.json` (welcome message, a notice banner, the featured group, group taglines and links, photo captions).
-- The world picks up changes when someone joins. GitHub Pages can take a few minutes to publish.
+### The big posters (Eclipse room, the three light boxes on the right wall)
+
+- Put a picture in `posters/` named `01.jpg`, `02.jpg` or `03.jpg` (PNG works too). `01` is the light box nearest the window end, `03` the one nearest the entrance.
+- Posters are tall, 9:16 (for example 1152 × 2048). Any size works; anything bigger than 2048 is shrunk. A picture of another shape is stretched, so crop it first.
+- Delete a poster's file and the light box goes back to its built-in art.
+- Each poster is downloaded at full size on its own, not shrunk onto a sheet.
+
+### How fast changes show
+
+- You upload single files as always. A robot (the "Update station sheets" action) stitches the photos, the wall of shame and the flyers into a few big pictures in `sheets/` and writes `feed.json`, which tells the world what changed.
+- Worlds uploaded since 11-29 check `feed.json` every 90 seconds and swap changed pictures and words in place, for everyone already in the world, no rejoin. Allow about 2 to 12 minutes in all (about a minute for the robot, up to 10 for GitHub Pages' cache).
+- They load what's near you first: walk into the Eclipse room and its pictures come next.
+- Older uploads of the world still read the single files and only update when someone joins.
 
 ### The wall of shame (Eclipse room, by the main door)
 
@@ -41,6 +53,8 @@ The images in the top of the repo are untouched. Worlds may be loading them by t
 Adding *new* slots (another photo frame, a new sign) needs one world re-upload, because VRChat only allows web links that are built into the world.
 
 ## How it works (for Claude)
+
+- **Since 11-29 (sheets):** `.github/scripts/build_feed.py` (run by `.github/workflows/sheets.yml` on pushes to `photos/`, `shame/`, `posters/`, `world.json`, and at the end of `events.yml`) writes `feed.json` = `{version: 2, updated, events: [...], world: {world.json}, sheets: {name: {file, v, items: {key: {r: [u, v, w, h], a: aspect}}}}}` and the sheets: `photos-a` (01-04) and `photos-b` (05-08) 2048 × 1536, `shame` 2048 × 1600 (01-03 wide, 04-06 tall), `flyers` 2048 × 2048 (board slots 1-6, shape kept), `poster-01..03` (≤ 2048). `r` is a Unity UV rectangle (v from the bottom), `v` a content hash: the world re-fetches a sheet when its `v` changes. Files are only rewritten when their bytes change. The single files and `events.json`/`world.json` stay for older uploads of the world.
 
 - `.github/ISSUE_TEMPLATE/event.yml`: the event form.
 - `.github/workflows/events.yml` runs `.github/scripts/build_events.py` on issue changes and every 3 hours. It rebuilds `events.json` from open issues labelled `event` by allowed authors (`ALLOWED_AUTHORS` in the workflow), resizes flyers to `flyers/1.jpg` … `6.jpg` in board order (cached in `flyers/cache/`), comments the status on the issue and commits as github-actions[bot]; that push makes GitHub Pages republish on its own.
