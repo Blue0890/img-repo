@@ -31,6 +31,13 @@ The images in the top of the repo are untouched. Worlds may be loading them by t
 - **Words under each photo:** in `world.json`, the `"shame"` list has one line per card (`"slot": "01"` … `"06"`). Type the text between the quotes after `"caption"`. One or two short lines fit; longer text shrinks, then is cut with "…".
 - New photos show for people who join after the change. New words show within half an hour for people already in the world.
 
+### Truck-kun's VICTIMS counter (the number plates)
+
+- `truckkun.txt` is one line: `count@time`, the checkpoint the counter starts from. `0@0` means "start from zero".
+- The world keeps the real count itself, in every player's VRChat save data. To lock in a checkpoint, copy the line the world shows you behind the Eclipse bar (only you see it) and paste it over this file's one line.
+- Checkpointing now and then means a room full of strangers starts from the real number, and keeps everyone's save data small. Hits before the checkpoint are dropped from saves because they're already inside the number.
+- Only ever paste the line the world shows. Typing a smaller number just lowers the plates.
+
 Adding *new* slots (another photo frame, a new sign) needs one world re-upload, because VRChat only allows web links that are built into the world.
 
 ## How it works (for Claude)
