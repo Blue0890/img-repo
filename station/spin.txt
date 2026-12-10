@@ -1,0 +1,114 @@
+# Blue Shift Eclipse: the spin-the-bottle table's prompts.
+# The table deals 12 of a preset's lines onto its glass and swaps 3 after every spin. Keep each line short (about 24 letters fits a slice).
+# Format (Thry's Bottle Spin task language): lists first, as "@name, value, value", then one section per preset.
+# In a line, these are filled in when it is dealt: @random_player (someone at the table), @random_integer(1,3), @letter, and any list's @name.
+# Lines starting with # are notes. Every preset needs at least 13 lines (25 is the plan). Chaos is built into the world and isn't in this file.
+@sips, 1 sip, 2 sips, 3 sips
+
+__Warm-up__
+Spinner drinks
+Everyone drinks
+Girls drink
+Guys drink
+Give 2 sips
+Left drinks
+Right drinks
+Quest users drink
+Desktop users drink
+Waterfall
+Pick a drink buddy
+Last to touch the table drinks
+First time here? Drink
+Tallest avatar drinks
+Smallest avatar drinks
+Tails drink
+Make a rule
+Cheers!
+Spin again
+Safe!
+Last to raise their hand drinks
+Toast someone, both drink
+Mute till next spin or drink
+Animal ears drink
+Last to sit drinks
+
+__After Hours__
+Spinner takes 2
+Give 3 shots
+Finish your drink
+Chug for 5 seconds
+Waterfall, you start
+Shot or dare
+Swap drinks with the left
+Last to the floor drinks
+Categories: loser drinks
+Rhyme time: loser drinks
+Last to point at the spinner drinks
+Blacked out tonight? Drink
+Staring contest: loser drinks
+Social!
+Pick two to drink
+Next drink's a double
+Full-body users drink
+AFK? Drink double
+Bartender's choice
+Microwave your drink
+Drunkest takes a cure
+Never have I ever: one round
+Everyone drinks, you drink 2
+Mirror dwellers drink
+Spinner makes a rule
+
+__Sinful__
+Kiss the left or drink
+Kiss the right or drink
+Blow someone a kiss
+Headpat someone
+Lap seat till next spin
+Remove a piece of clothing or drink
+Hand on their thigh till next spin
+Hold hands till next spin
+Pickup line on the right
+Wear your most suggestive outfit
+Cutest here drinks
+Biggest flirt drinks
+Taken? Drink
+Single? Drink
+7 seconds in the booth
+Rate the spinner out of 10
+Pick a couple, they drink
+Lap pillow till next spin
+Boop someone's nose
+Hand someone your drink
+Confess a crush or drink 2
+Wink at someone, they drink
+Hot tub with someone
+Compliment someone, both drink
+Clone someone's avatar
+
+__No Drinks__
+Dance for 10 seconds
+Strike a pose
+Tell a joke
+Truth from the left
+Dare from the right
+Impression of the spinner
+Worst avatar you own
+Talk in an accent
+Compliment the spinner
+Everyone: a fun fact
+Two truths and a lie
+30 second story
+Spin again
+Safe!
+Sing one line
+Only questions till next spin
+Hum it, they guess
+Give someone a nickname
+Say something nice, left
+Grow as tall as the ceiling allows till next spin
+Last to jump does a dare
+Group photo!
+Shrink till next spin
+Swap spots with someone
+Make a rule
