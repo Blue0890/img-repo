@@ -28,6 +28,15 @@ The images in the top of the repo are untouched. Worlds may be loading them by t
 - Put a picture in `posters/` named `01.jpg`, `02.jpg` or `03.jpg` (PNG works too). `01` is the light box nearest the window end, `03` the one nearest the entrance.
 - Posters are tall, 9:16 (for example 1152 × 2048). Any size works; anything bigger than 2048 is shrunk. A picture of another shape is stretched, so crop it first.
 - Delete a poster's file and the light box goes back to its built-in art.
+
+### The Cinema lobby's posters (the eight lit poster boxes)
+- Same folder, `posters/04.jpg` to `posters/11.jpg`. Numbered going round the lobby to the right as you come in the main door:
+  - `04`, `05`: the back wall, right of the main door (`05` is the one by the dumbwaiter)
+  - `06`, `07`: the tunnel wall (`06` is nearer the black door)
+  - `08`, `09`, `10`: the front wall over the banquette (`08` at the tunnel end)
+  - `11`: the back wall, left of the main door (by the lift)
+- These boxes are 2:3 (for example 1366 × 2048), not 9:16 like the Eclipse ones. Crop first, or the picture is stretched.
+- Delete a file and that box goes back to its built-in art.
 - Each poster is downloaded at full size on its own, not shrunk onto a sheet.
 
 ### How fast changes show

@@ -1,0 +1,54 @@
+# The Fifth Star's vibe check: the questions the bouncer's screen shows (Blue's list, 12-07).
+# The guest pushes EASY or HARD in the airlock; the bouncer's screen picks one question of that kind at random.
+# Format: a [EASY] or [HARD] line starts a section; each question is one line; an "A:" line right under a question is its answer.
+# A question with no "A:" line shows "Use best judgement". Lines starting with # are notes.
+# Feel free to make your own: just follow the spirit of the questions.
+
+[HARD]
+Explain the holographic black hole theory.
+A: All matter that falls into a black hole has its information encoded on the surface of the event horizon, through the holographic principle.
+What are the two primary drivers of a pulsar's frequency?
+A: Magnetic fields and spin.
+What is the equation that describes the exchange rate between energy and matter?
+A: E = mc^2 (borderline easy)
+Consider a spherical cow at 15,000 ft. What speed will it reach by sea level?
+A: 160 m/s (within 10 m/s either way is close enough)
+Who discovered and studied the psychological principle of a being subconsciously conditioned to respond to stimuli?
+A: Ivan Pavlov
+What is the second law of thermodynamics?
+A: The entropy of a closed system will increase.
+What is frame dragging, in the context of spacetime?
+A: The effect an extremely massive spinning object has of dragging the fabric of spacetime round with it.
+What is the scientific name for DNA?
+A: Deoxyribonucleic acid (borderline easy)
+Why is the sky blue? (Literally.)
+A: Scattering of the shorter wavelengths of light.
+How many Stones of Barenziah are there in The Elder Scrolls V: Skyrim?
+A: 24
+What is dihydrogen monoxide in layman's terms, and what industrial facilities are completely reliant on it?
+A: Water, and hydroelectric facilities.
+What does IK stand for in a VR context?
+A: Inverse kinematics.
+What is the Page-Wootters mechanism theory?
+A: It says time might be an emergent phenomenon from quantum entanglement.
+How can you use Page curves and the Page-Wootters mechanism to theorize that black holes may contain internal infinite universes?
+A: After a black hole's Page time, its Hawking radiation carries coherent information instead of just heat, which implies its inside is made of quantum structures (black holes are treated as one macro quantum object). Apply the Page-Wootters mechanism to those internal quantum states and it gives rise to time, infinite space and energy. Also known as a universe.
+What is the fine structure constant?
+A: About 1/137, alpha: the strength of the electromagnetic force on charged particles.
+
+[EASY]
+What was your first console, and your favorite game on it?
+A: PS3 or older is recommended, but use your best judgement.
+What was your first phone, and the most used app on it?
+What is your favorite pasta, and why?
+What is your favorite pasta noodle?
+Which Mario game is your current favorite?
+What Wii game have you played the most, and why?
+Describe coffee without saying coffee, cup, mug, dark roast, beans or caffeine.
+A: Mix and match the forbidden words. Use best judgement.
+What is one non-food use for a toaster?
+What is rule 5 for this bar?
+A: Check the group info.
+What is rule 8 for this bar?
+A: For when you're suspicious: rule 8 doesn't exist.
+Say something that sounds hurtful but isn't.

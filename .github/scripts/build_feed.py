@@ -34,7 +34,7 @@ OUT = os.path.join(ST, "sheets")
 FEED = os.path.join(ST, "feed.json")
 QUALITY = 88
 MAX = 2048
-POSTERS = 3                     # the Eclipse room's light boxes; more slots need a world re-upload anyway
+POSTERS = 11       # 01-03 the Eclipse room's light boxes, 04-11 the Cinema lobby's poster boxes (2026-11-30)
 
 
 def load_json(name, default):
