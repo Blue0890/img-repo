@@ -26,8 +26,8 @@ jobs:
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       # Only these GitHub accounts can put records in the crate. Add a name, comma-separated, to let someone in
-      # (King: add his GitHub name here once he has an account, e.g. "Blue0890,KingsName").
-      ALLOWED_AUTHORS: Blue0890
+      # (kinglamar41 is King, added 12-11).
+      ALLOWED_AUTHORS: Blue0890,kinglamar41
       RECORD_ISSUE: ${{ github.event.issue.number }}
     steps:
       - uses: actions/checkout@v4
