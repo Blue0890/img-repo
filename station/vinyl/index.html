@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Crate · The Fifth Star listening room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --night: #070b22;
+    --navy: #0b1030;
+    --panel: #111842;
+    --gold: #c4933a;
+    --gold-soft: #e2c58e;
+    --ink: #e8ecff;
+    --mute: #8f99c8;
+    --blue: #2a1bff;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--night); }
+  body {
+    margin: 0; min-height: 100vh; color: var(--ink);
+    font: 400 15px/1.5 Inter, system-ui, sans-serif;
+    background:
+      radial-gradient(1200px 520px at 50% -180px, rgba(42, 27, 255, .28), transparent 70%),
+      radial-gradient(900px 400px at 50% 110%, rgba(196, 147, 58, .08), transparent 70%),
+      var(--night);
+  }
+  header { text-align: center; padding: 56px 20px 28px; }
+  .kicker {
+    font: 500 12px/1 Inter, sans-serif; letter-spacing: .32em; text-transform: uppercase;
+    color: var(--gold-soft); opacity: .85;
+  }
+  h1 {
+    font: 600 clamp(34px, 6vw, 58px)/1.05 Cinzel, Georgia, serif; letter-spacing: .04em;
+    margin: 14px 0 10px; color: var(--ink);
+  }
+  .rule {
+    width: 140px; height: 1px; margin: 18px auto; border: 0;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .count { color: var(--mute); font-size: 14px; letter-spacing: .04em; }
+  .count b { color: var(--gold-soft); font-weight: 500; }
+  .bar {
+    display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap;
+    max-width: 1180px; margin: 0 auto; padding: 8px 20px 30px;
+  }
+  .search {
+    flex: 1 1 260px; max-width: 420px; padding: 12px 18px; border-radius: 999px;
+    border: 1px solid rgba(196, 147, 58, .35); background: rgba(17, 24, 66, .7); color: var(--ink);
+    font: inherit; outline: none;
+  }
+  .search:focus { border-color: var(--gold); }
+  .search::placeholder { color: var(--mute); }
+  select.search { flex: 0 0 auto; max-width: none; cursor: pointer; }
+  .add {
+    padding: 12px 24px; border-radius: 999px; text-decoration: none; white-space: nowrap;
+    color: var(--night); background: linear-gradient(180deg, #e2c58e, var(--gold));
+    font: 600 13px/1 Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .15) inset, 0 8px 24px rgba(196, 147, 58, .18);
+  }
+  .add:hover { filter: brightness(1.08); }
+  main {
+    display: grid; gap: 26px 22px; max-width: 1180px; margin: 0 auto; padding: 0 20px 80px;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+  .rec { position: relative; isolation: isolate; }
+  .sleeve {
+    position: relative; aspect-ratio: 1; border-radius: 6px; overflow: hidden;
+    background-color: var(--panel); background-repeat: no-repeat; background-size: 800% 800%;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, .06) inset, 0 14px 30px rgba(0, 0, 0, .45);
+    transition: transform .25s ease;
+  }
+  .sleeve.blank {
+    display: grid; place-items: center; text-align: center; padding: 14px;
+    font: 600 15px/1.25 Cinzel, Georgia, serif; color: var(--gold-soft);
+    background-image: radial-gradient(circle at 50% 50%, rgba(42, 27, 255, .25), transparent 65%);
+  }
+  .disc {
+    position: absolute; top: 4%; right: 4%; width: 92%; aspect-ratio: 1; border-radius: 50%;
+    background: radial-gradient(circle, #222 0 3%, #0a0a0a 3.4% 30%, #151515 31%, #050505 70%, #111 71%);
+    background-size: cover; transition: transform .35s ease; z-index: -1;
+  }
+  .rec:hover .disc { transform: translateX(26%); }
+  .rec:hover .sleeve { transform: translateX(-4%); }
+  .meta { padding: 10px 2px 0; }
+  .title { font-weight: 500; line-height: 1.3; }
+  .artist { color: var(--mute); font-size: 13px; }
+  .links { display: flex; gap: 14px; margin-top: 6px; font-size: 12px; letter-spacing: .06em; }
+  .links a { color: var(--gold-soft); text-decoration: none; opacity: .85; }
+  .links a:hover { opacity: 1; text-decoration: underline; }
+  .slot { color: var(--mute); font-variant-numeric: tabular-nums; }
+  .empty { grid-column: 1 / -1; text-align: center; color: var(--mute); padding: 60px 0; }
+  footer { text-align: center; color: var(--mute); font-size: 12px; padding: 0 20px 40px; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">The Fifth Star · Listening room</div>
+  <h1>The Crate</h1>
+  <hr class="rule">
+  <div class="count" id="count">Opening the crate…</div>
+</header>
+<div class="bar">
+  <input class="search" id="q" type="search" placeholder="Search titles and artists" autocomplete="off">
+  <select class="search" id="sort">
+    <option value="slot">In crate order</option>
+    <option value="title">Title, A to Z</option>
+    <option value="artist">Artist, A to Z</option>
+  </select>
+  <a class="add" href="https://github.com/Blue0890/img-repo/issues/new?template=record.yml">Add a record</a>
+</div>
+<main id="grid"></main>
+<footer>Every record here plays on the turntable in the Fifth Star's listening room.</footer>
+<script>
+  const REPO = "https://github.com/Blue0890/img-repo";
+  let data = { records: [], cap: 200, grid: 8, sheets: [] };
+
+  function esc(s) {
+    return String(s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function card(r) {
+    const g = data.grid, per = g * g, i = (r.slot - 1) % per;
+    const col = i % g, row = Math.floor(i / g);
+    const sheet = data.sheets[r.sheet - 1];
+    const pos = `${(col / (g - 1)) * 100}% ${(row / (g - 1)) * 100}%`;
+    const sleeve = r.sleeve && sheet
+      ? `<div class="sleeve" style="background-image:url('${sheet.file}?v=${sheet.v}');background-position:${pos}"></div>`
+      : `<div class="sleeve blank">${esc(r.title)}</div>`;
+    const disc = r.discArt
+      ? `<div class="disc" style="background:url('${r.discArt}?v=${r.v}') center/cover"></div>`
+      : `<div class="disc"></div>`;
+    const listen = r.song ? `<a href="${esc(r.song)}" target="_blank" rel="noopener">Listen</a>` : "";
+    return `<article class="rec">${disc}${sleeve}
+      <div class="meta">
+        <div class="title">${esc(r.title)}</div>
+        ${r.artist ? `<div class="artist">${esc(r.artist)}</div>` : ""}
+        <div class="links"><span class="slot">No. ${String(r.slot).padStart(3, "0")}</span>${listen}
+          <a href="${REPO}/issues/${r.issue}" target="_blank" rel="noopener">Edit</a></div>
+      </div></article>`;
+  }
+
+  function render() {
+    const q = document.getElementById("q").value.trim().toLowerCase();
+    const by = document.getElementById("sort").value;
+    let list = data.records.filter(r => !q || (r.title + " " + r.artist).toLowerCase().includes(q));
+    if (by !== "slot") list = list.slice().sort((a, b) => (a[by] || "~").localeCompare(b[by] || "~"));
+    document.getElementById("grid").innerHTML = list.length
+      ? list.map(card).join("")
+      : `<div class="empty">${data.records.length ? "Nothing in the crate matches that." : "The crate is empty. Add the first record."}</div>`;
+  }
+
+  fetch("records.json?t=" + Date.now()).then(r => r.json()).then(d => {
+    data = d;
+    document.getElementById("count").innerHTML = `<b>${d.count}</b> of ${d.cap} records`;
+    render();
+  }).catch(() => {
+    document.getElementById("count").textContent = "The crate is empty.";
+    render();
+  });
+  document.getElementById("q").addEventListener("input", render);
+  document.getElementById("sort").addEventListener("change", render);
+</script>
+</body>
+</html>
