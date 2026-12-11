@@ -17,7 +17,7 @@ https://blue0890.github.io/img-repo/station/vinyl/
 - **Take a record out:** close its page.
 - Square pictures work best. Anything else is cropped from the middle; disc art is cropped to a circle.
 - The crate holds **200** records. Slots are numbered 001 to 200 and a record keeps its slot.
-- Only the accounts listed in `ALLOWED_AUTHORS` can add records (Blue0890 now; King once his GitHub name is added); pages from anyone else are ignored. To let someone in, add their
+- Only the accounts listed in `ALLOWED_AUTHORS` can add records (Blue0890 and King, kinglamar41); pages from anyone else are ignored. To let someone in, add their
   GitHub name to `ALLOWED_AUTHORS` in `.github/workflows/records.yml`.
 
 ## What updates by itself, and what waits for a world upload
