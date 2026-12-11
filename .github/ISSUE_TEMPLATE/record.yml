@@ -1,0 +1,59 @@
+name: "Add a record to the crate"
+description: Put a record in the Fifth Star listening room (sleeve art, disc art and its song).
+title: "Record: "
+labels: ["record"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in and submit. A comment appears on this page a minute or two later saying where the record went.
+        **Edit** this page to change the record. **Close** it to take the record out of the crate.
+        Pictures: drag or paste one image into each picture box, and **wait until a link appears in the box** before you submit.
+        On a phone it can be easier to submit first, then post the pictures as comments (see the last box).
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: "Song or album title"
+    validations:
+      required: true
+  - type: input
+    id: artist
+    attributes:
+      label: Artist
+      placeholder: "Who made it"
+  - type: input
+    id: song
+    attributes:
+      label: SoundCloud link
+      description: |
+        The full soundcloud.com link (copy it from the address bar, not the short on.soundcloud.com share link).
+        New songs play in the world after Blue's next world upload; the pictures and names show up on their own.
+      placeholder: "https://soundcloud.com/artist/track"
+  - type: textarea
+    id: sleeve
+    attributes:
+      label: Sleeve art
+      description: The cover. Square works best; anything else is cropped to a square from the middle.
+  - type: dropdown
+    id: disc_kind
+    attributes:
+      label: Disc art is
+      options:
+        - A full picture disc (the whole record is the picture)
+        - The centre label only
+        - None (plain black vinyl)
+    validations:
+      required: true
+  - type: textarea
+    id: disc
+    attributes:
+      label: Disc art
+      description: |
+        For a picture disc, the whole disc; for a label, just the label. Square works best; it is cropped to a circle.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (optional)
+      description: |
+        Anything else. Pictures posted later as comments count too: a picture in a comment that says "disc" swaps the disc art; any other picture in a comment swaps the sleeve. The newest one wins.
