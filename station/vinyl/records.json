@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "updated": "2026-12-11T05:03:35Z",
+ "cap": 200,
+ "count": 0,
+ "grid": 8,
+ "sheets": [
+  {
+   "file": "sheets/sleeves-1.jpg",
+   "v": "",
+   "slots": [
+    1,
+    64
+   ]
+  },
+  {
+   "file": "sheets/sleeves-2.jpg",
+   "v": "",
+   "slots": [
+    65,
+    128
+   ]
+  },
+  {
+   "file": "sheets/sleeves-3.jpg",
+   "v": "",
+   "slots": [
+    129,
+    192
+   ]
+  },
+  {
+   "file": "sheets/sleeves-4.jpg",
+   "v": "",
+   "slots": [
+    193,
+    200
+   ]
+  }
+ ],
+ "records": []
+}
