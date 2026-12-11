@@ -1,13 +1,13 @@
 {
  "version": 1,
- "updated": "2026-12-11T05:03:35Z",
+ "updated": "2026-12-11T05:49:37Z",
  "cap": 200,
- "count": 0,
+ "count": 1,
  "grid": 8,
  "sheets": [
   {
    "file": "sheets/sleeves-1.jpg",
-   "v": "",
+   "v": "54336d0f47",
    "slots": [
     1,
     64
@@ -38,5 +38,25 @@
    ]
   }
  ],
- "records": []
+ "records": [
+  {
+   "slot": 1,
+   "issue": 6,
+   "title": "Jam Buds",
+   "artist": "Rebecca sugar",
+   "song": "https://soundcloud.com/user-45562373/jam-buds",
+   "disc": "none",
+   "sleeve": "sleeves/001.jpg",
+   "discArt": "",
+   "v": "43ca004f11",
+   "sheet": 1,
+   "r": [
+    0.0,
+    0.875,
+    0.125,
+    0.125
+   ],
+   "by": "Blue0890"
+  }
+ ]
 }
