@@ -1,0 +1,140 @@
+# Blue Shift Eclipse: the truth or dare room's prompts.
+# Eight sections: each heat has truths and dares. One prompt a line, about 90 letters at most so it fits the board. Lines starting with # are notes.
+# @random_player becomes someone else in the room (never a spectator). Needs at least 3 lines in a section, 40 at most. The world dares are built into the world, not here.
+# This file is the built-in copy. Push it to the img-repo as station/tod.txt and the world picks up changes by itself.
+
+__Warm-up truth__
+What’s the oldest avatar you still have saved?
+Who here did you meet first?
+What’s the longest you’ve been in VRChat in one sitting?
+What’s a song you’d never admit to playing on repeat?
+What’s the worst first impression you’ve ever made?
+What do you do in here when nobody’s online?
+What’s the most you’ve ever spent on an avatar?
+What’s something you’re weirdly good at?
+What’s your go-to drink, and what does it say about you?
+What’s the last thing that made you laugh till it hurt?
+Which world do you secretly go back to alone?
+What’s a hill you’ll die on?
+Have you ever fallen asleep in VR? Where did you wake up?
+What’s the pettiest reason you’ve blocked someone?
+What’s one thing @random_player is better at than you?
+
+__Warm-up dare__
+Do your best runway walk round the room.
+Talk like a flight attendant till your next turn.
+Give @random_player a compliment they’ve never heard.
+Tell a joke. If nobody laughs, tell another.
+Show everyone your oldest avatar.
+Do an impression of @random_player.
+Dance for ten seconds. No music. Commit.
+Say everything as a question till your next turn.
+Introduce @random_player like they’re walking out on stage.
+Sit on the floor till your next turn.
+Swap seats with @random_player.
+Toast the room. Make it dramatic.
+Speak only in a whisper till your next turn.
+Strike a pose and hold it till someone else picks.
+Let the room give you a nickname. It sticks tonight.
+
+__After Hours truth__
+What’s the worst thing you’ve done for a free drink?
+What’s the last lie you told in this club?
+Who here would you call to get you out of trouble?
+What’s a rumour about you that’s true?
+What’s the dumbest thing you’ve done to get someone’s attention?
+Have you ever muted someone here? Who?
+What’s your most-used excuse for leaving early?
+What’s the worst date you’ve been on, in VR or out?
+Who in here gives the worst advice?
+What’s something you’ve never told @random_player?
+What’s the most embarrassing thing on your friends list?
+What did you think of @random_player when you first met?
+When did you last pretend to be AFK?
+What’s your biggest green flag? Now the red one.
+What would get you thrown out of here?
+
+__After Hours dare__
+Let @random_player pick your avatar for the next ten minutes.
+Go out on the loft and announce that you’ve arrived.
+Do a shot with @random_player. They choose it.
+Flirt with the bartender’s empty chair for fifteen seconds.
+Do a slow spin and rate yourself out of ten. Be honest.
+Tell the room your most controversial opinion.
+Ask a stranger downstairs what they’d dare you to do.
+Give a eulogy for your dignity.
+Do your best pick-up line on @random_player.
+Let the room ask you one question. You can’t dodge it.
+Be @random_player’s hype person till your next turn.
+Swap outfits: change to the wildest avatar you own.
+Lose a staring contest with @random_player. Whoever laughs drinks.
+Sing one line of the last song you played.
+Dance with @random_player till the song changes.
+
+__Sinful truth__
+Who in here would you kiss?
+What’s the boldest thing you’ve ever said to someone in here?
+What’s your type? Point if they’re in the room.
+Have you ever had a crush on someone here?
+What’s the most shameless you’ve ever been over a text?
+Who’s the biggest flirt in the room, and are you jealous?
+What’s your favourite thing about @random_player? Look at them when you say it.
+What’s a compliment that would work on you every time?
+Slow dance or a dark corner?
+What’s the last thing that made you blush?
+Have you ever left a room because you liked someone too much?
+Who here has the best voice?
+What would it take to get you to dance on that stand?
+What’s the worst place you’ve caught feelings?
+Truth or dare with @random_player alone: would you?
+
+__Sinful dare__
+Lap pillow with @random_player till your next turn.
+Whisper something to @random_player. Never tell us what.
+Hold hands with whoever’s on your left till your next turn.
+Headpat everyone in the room. Take your time.
+Sit closer to @random_player than you should.
+Change into the avatar you’d wear to get someone’s attention.
+Blow a kiss across the room. Whoever catches it goes next.
+Tell @random_player what you’d order them at the bar, and why.
+Slow dance with @random_player for thirty seconds.
+Say something nice to @random_player without breaking eye contact.
+Rest your head on @random_player’s shoulder for a minute.
+Give your best bedroom eyes to the board.
+Take @random_player to a booth for sixty seconds. Just talk.
+Let @random_player pose you. Hold it till your next turn.
+Confess something small. Make it sound terrible.
+
+__No Drinks truth__
+What’s the kindest thing someone’s done for you in here?
+What’s a skill you’d learn if you had a free year?
+What did you want to be when you were ten?
+What’s the best gift you’ve ever been given?
+What’s your comfort movie?
+What’s something you changed your mind about this year?
+Which fictional world would you move to?
+What’s a smell that takes you straight back somewhere?
+What’s the most useless fact you know?
+What’s the bravest thing you’ve done lately?
+If you ran this club, what would you add?
+What’s your worst habit in games?
+What’s the best thing about @random_player?
+Whose playlist would you steal?
+What’s one thing on your list for next year?
+
+__No Drinks dare__
+Act out a film. The room guesses.
+Do ten seconds of your worst dancing.
+Speak in rhyme till your next turn.
+Do a dramatic reading of your last message. Skip the private ones.
+Be a statue till someone makes you laugh.
+Hum a song. Whoever gets it picks next.
+Teach the room a dance move.
+Narrate what @random_player is doing for the next minute.
+Do a weather report for this room.
+Switch to your smallest avatar.
+Give a one-minute tour of this room as if it’s a museum.
+Talk like a villain till your next turn.
+High five everyone in the room.
+Tell a thirty second story that starts with the word “unfortunately”.
+Thank the stand for its service.
