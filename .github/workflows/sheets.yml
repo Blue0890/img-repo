@@ -10,6 +10,8 @@ on:
       - "station/shame/**"
       - "station/posters/**"
       - "station/world.json"
+      - "station/rotating/**"
+      - ".github/scripts/build_rotating.py"
       - ".github/scripts/build_feed.py"
   workflow_dispatch:
 
@@ -32,10 +34,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install --quiet pillow
+      - run: pip install --quiet pillow numpy
 
       - name: Build station/feed.json and station/sheets/
         run: python .github/scripts/build_feed.py
+
+      - name: Build station/rotating/ (the rotating posters)
+        run: python .github/scripts/build_rotating.py
 
       - name: Commit if anything changed
         run: |
@@ -53,5 +58,6 @@ jobs:
             git fetch -q origin main
             git reset -q --hard origin/main
             python .github/scripts/build_feed.py
+            python .github/scripts/build_rotating.py
           done
           exit 1
